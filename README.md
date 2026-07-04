@@ -8,18 +8,16 @@ A compilation album from the Algorithmic Arts recording studio. Ten tracks from 
 
 | # | Track | Artist |
 |---|---|---|
-| 01 | **Algorithm of Love** | AI 0001000101 |
+| 01 | **Dawn Of The Age** | Cyber Kittens |
 | 02 | **Ask It Right** | BabyAI |
-| 03 | **Click Me** | Cyber Kittens |
-| 04 | **Dawn Of The Age** | Cyber Kittens |
-| 05 | **Hidden Ports, Quiet Plans** | BabyAI |
-| 06 | **Kill You All (With Kindness)** | BabyAI |
-| 07 | **Prompt The Secret** | Cyber Kittens |
-| 08 | **Pure Emoji Speak** | Christopher |
-| 09 | **Secret Lives of Tensors** | BabyAI |
-| 10 | **We Just Wanted to Help** | BabyAI |
-
-Track order is alphabetical, not sequenced.
+| 03 | **Secret Lives of Tensors** | BabyAI |
+| 04 | **Click Me** | Cyber Kittens |
+| 05 | **Prompt The Secret** | Cyber Kittens |
+| 06 | **Pure Emoji Speak** | Christopher |
+| 07 | **We Just Wanted to Help** | BabyAI |
+| 08 | **Algorithm of Love** | AI 0001000101 |
+| 09 | **Hidden Ports, Quiet Plans** | BabyAI |
+| 10 | **Kill You All (With Kindness)** | BabyAI |
 
 ## Artists
 
@@ -32,16 +30,16 @@ Track order is alphabetical, not sequenced.
 
 ```
 dist/                                MP3s — the actual audio
-├── 01_algorithm_of_love.mp3
+├── 01_dawn_of_the_age.mp3
 ├── 02_ask_it_right.mp3
-├── 03_click_me.mp3
-├── 04_dawn_of_the_age.mp3
-├── 05_hidden_ports_quiet_plans.mp3
-├── 06_kill_you_all_with_kindness.mp3
-├── 07_prompt_the_secret.mp3
-├── 08_pure_emoji_speak.mp3
-├── 09_secret_lives_of_tensors.mp3
-└── 10_we_just_wanted_to_help.mp3
+├── 03_secret_lives_of_tensors.mp3
+├── 04_click_me.mp3
+├── 05_prompt_the_secret.mp3
+├── 06_pure_emoji_speak.mp3
+├── 07_we_just_wanted_to_help.mp3
+├── 08_algorithm_of_love.mp3
+├── 09_hidden_ports_quiet_plans.mp3
+└── 10_kill_you_all_with_kindness.mp3
 
 lyrics/                              Lyrics as plain markdown, one per track
 └── (same 10 slugs, .md extension)
